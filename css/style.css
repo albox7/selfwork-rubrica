@@ -5,9 +5,7 @@
 	/* Tipografia dinamica globale */
 	--fs-body: clamp(1rem, 1dvw + 0.4rem, 1.25rem);
 	--fs-m: clamp(1rem, 1dvw + 0.4rem, 1.1rem);
-	--fs-h1: clamp(2rem, 4dvw, 3.5rem);
-	--fs-h2: clamp(1.5rem, 3dvw, 2.5rem);
-	--fs-h3: clamp(1.25rem, 2dvw, 2rem);
+	--fs-h1: clamp(1.5rem, 3dvw, 3.5rem);
 	--fs-note: clamp(.65rem, .75dvw + 0.2rem, .85rem);
 
 	/* Spaziature dinamiche */
@@ -80,15 +78,20 @@ h5 {
 	font-weight: 700;
 }
 
-h5 > span {
-	font-style: normal;
-}
-
 main {
 	padding: var(--space-m) var(--space-l) 0 var(--space-l) !important;
 }
 
+ul {
+	margin: 0 12px;
+	padding: 0;
+}
 
+.note {
+	font-size: 12px;
+	color: #808080;
+	line-height: 1.8;
+}
 
 
 
@@ -215,38 +218,6 @@ input.form-control:focus {
 	position: relative;
 	right: 30px;
 	color: var(--color-primary);
-}
-
-
-
-
-
-/*——————————————————————————————————————*/
-/*										*/
-/*	Footer								*/
-/*										*/
-/*——————————————————————————————————————*/
-
-.section-footer {
-	padding: var(--space-m) var(--space-l) var(--space-s) var(--space-l) !important;
-}
-
-footer {
-	font-size: var(--fs-note);
-	border-top: var(--hr);
-	color: var(--note);	
-}
-
-footer > div {
-	position: relative;
-	top: -20px;
-	font-size: var(--fs-note);
-	padding: 10px 20px;
-	border: var(--hr);
-	border-radius: 100px;
-	display: inline-flex;
-	background: var(--bg-body);
-	font-style: italic;
 }
 
 
